@@ -1,0 +1,5 @@
+.env
+data/
+*.pth
+__pycache__/
+venv/
